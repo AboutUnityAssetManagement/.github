@@ -19,6 +19,10 @@ AssetBundle、Addressables、资源打包与解析，框架示例另见 AboutUni
 
 [AboutUnityFramework/HybridCLR_YooAsset_UniTask](https://github.com/AboutUnityFramework/HybridCLR_YooAsset_UniTask) · [AboutUnityFramework/AssetBundleLoadManager](https://github.com/AboutUnityFramework/AssetBundleLoadManager) · [Game-Challenge/AssetStudio](https://github.com/Game-Challenge/AssetStudio)
 
+## 资源结构分析
+
+- [StructDumpDifferenceTool](https://github.com/AboutUnityAssetManagement/StructDumpDifferenceTool) · AssetRipper 类型树比较
+
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验室](https://github.com/Game-Challenge)
