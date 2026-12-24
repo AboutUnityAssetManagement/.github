@@ -17,7 +17,7 @@ AssetBundle、Addressables、资源打包与解析，框架示例另见 AboutUni
 
 ## 相关项目
 
-[AboutUnityFramework/HybridCLR_YooAsset_UniTask](https://github.com/AboutUnityFramework/HybridCLR_YooAsset_UniTask) · [AboutUnityFramework/AssetBundleLoadManager](https://github.com/AboutUnityFramework/AssetBundleLoadManager) · [Game-Challenge/AssetStudio](https://github.com/Game-Challenge/AssetStudio)
+[AboutUnityFramework/HybridCLR_YooAsset_UniTask](https://github.com/AboutUnityFramework/HybridCLR_YooAsset_UniTask) · [AboutUnityFramework/AssetBundleLoadManager](https://github.com/AboutUnityFramework/AssetBundleLoadManager) · [AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio)（Perfare 版，另见 [zhangjiequan 扩展分支](https://github.com/AboutUnityAssetManagement/AssetStudio/tree/variants/zhangjiequan)）
 
 ## 资源结构分析
 
